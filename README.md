@@ -1,4 +1,4 @@
-# ChandraGenAI - Shopify Store Insights-Fetcher
+# ChandanaGenAI - Shopify Store Insights-Fetcher
 
 A Python FastAPI app to fetch and organize brand/store insights from any Shopify-powered website, **without using the Shopify API**.
 
